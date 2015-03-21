@@ -19,6 +19,5 @@ Format JSON, wymagana autentykacja/autoryzacja.
   "name" : "nazwa hosta 1",
   "ipAddress" : "127.0.0.1",
   "macAddress" : "00:0A:E6:3E:FD:E1",
-  "sensorId" : 1
 }
 ```

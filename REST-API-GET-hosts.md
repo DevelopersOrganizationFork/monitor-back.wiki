@@ -18,4 +18,22 @@ Format JSON, wymagana autentykacja/autoryzacja.
 * nameContains (opcjonalny) - zwraca kolekcję hostów, których nazwa zawiera wartość nameContains.
 
 
-
+**Przykładowy rezultat:**
+```
+{
+  "hosts" : [
+    {
+      "id" : 1,
+      "name" : "nazwa hosta 1"
+    },
+    {
+      "id" : 2,
+      "name" : "nazwa hosta 2"
+    },
+    {
+      "id" : 3,
+      "name" : "nazwa hosta 3"
+    }
+  ]
+}
+```

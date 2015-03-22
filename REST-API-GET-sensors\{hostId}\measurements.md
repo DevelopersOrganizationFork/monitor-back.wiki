@@ -46,5 +46,6 @@ Format JSON, wymagana autentykacja/autoryzacja.
       "memory" : "76",
       "network" : 52
     }
+  ]
 }
 ```

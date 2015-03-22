@@ -13,7 +13,7 @@ Format JSON, wymagana autentykacja/autoryzacja.
 **Parametry:**
 
 * lastCount (opcjonalny) - zwraca {lastCount} ostatnich wyników
-* measurementType (opcjonalny) [DEFAULT, COMPLEX] - zwraca listę pomiarów typu {measurementType}
+* measurementType (opcjonalny) [ALL, CPU, MEMORY, NETWORK] - zwraca pomiary wybranego typu {measurementType}, domyślny typ: ALL.
 * fromDate (opcjonalny) - zwraca listę pomiarów, które zostały wykonane po dacie {fromDate}
 * toDate (opcjonalny) - zwraca listę pomiarów, które zostały wykonane do daty {toDate}
 
@@ -24,7 +24,6 @@ Format JSON, wymagana autentykacja/autoryzacja.
   "measurements" : [
     {
       "id" : "1",
-      "type" : "DEFAULT",
       "date" : "22/03/2015 10:53:22",
       "cpu" : "14",
       "memory" : "56",
@@ -32,7 +31,6 @@ Format JSON, wymagana autentykacja/autoryzacja.
     },
     {
       "id" : "2",
-      "type" : "DEFAULT",
       "date" : "22/03/2015 10:48:23",
       "cpu" : "18",
       "memory" : "58",
@@ -40,7 +38,6 @@ Format JSON, wymagana autentykacja/autoryzacja.
     }
     {
       "id" : "3",
-      "type" : "DEFAULT",
       "date" : "22/03/2015 10:43:25",
       "cpu" : "35",
       "memory" : "76",

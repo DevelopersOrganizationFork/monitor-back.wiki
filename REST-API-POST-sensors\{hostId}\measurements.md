@@ -27,6 +27,6 @@ Format JSON, wymagana autentykacja/autoryzacja.
 ```
 {
   "id" : 132,
-  "message" : "OK"
+  "message" : "Created successfully!"
 }
 ```

@@ -24,6 +24,14 @@ Format JSON, wymagana autentykacja/autoryzacja.
 ```
 
 **Przykładowy rezultat:**
+Nagłówek:
+```
+Request Method:POST
+Status Code:303 See Other
+Location:/hosts/{hostId}/measurements/{measurementId}
+```
+
+Odpowiedź:
 ```
 {
   "id" : 132,

@@ -15,7 +15,7 @@ Format JSON, wymagana autentykacja/autoryzacja.
 
 **Parametry:**
 
-* nameContains (opcjonalny) - zwraca kolekcję hostów, których nazwa zawiera wartość nameContains.
+* name (opcjonalny) - zwraca kolekcję hostów, których nazwa zawiera wartość name, np. /hosts?name=zeus*, gdzie * spowoduje wyszukiwanie w trybie 'substring search'.
 
 
 **Przykładowy rezultat:**

@@ -1,4 +1,4 @@
-##GET /sensors/{hostId}/measurements/{id}##
+##GET /hosts/{hostId}/measurements/{measurementsId}##
 
 Powrót do: [REST API](https://github.com/DevelopersOrganizationFork/monitor-back/wiki/REST-API)
 

@@ -1,9 +1,9 @@
 
-##POST /sensors/{hostId}/measurements/{id}##
+##POST /hosts/{hostId}/measurements/{measurementId}##
 
 Powrót do: [REST API](https://github.com/DevelopersOrganizationFork/monitor-back/wiki/REST-API)
 
-Edytuje pomiar złożony o danym {id}.
+Edytuje pomiar złożony o danym {measurementId}.
 
 **Informacje o zasobie:**
 

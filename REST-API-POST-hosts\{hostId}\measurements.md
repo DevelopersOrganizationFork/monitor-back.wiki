@@ -30,7 +30,7 @@ Status Code:303 See Other
 **Przykładowa odpowiedź:**
 
 ```
-Request Method:POST
+Request Method:GET
 Status Code:200 OK
 Location:/hosts/{hostId}/measurements/{measurementId}
 

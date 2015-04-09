@@ -20,7 +20,7 @@ Format JSON, wymagana autentykacja/autoryzacja.
 
 **Przykładowy rezultat:**
 ```
-Request Method:POST
+Request Method:GET
 Status Code:200 OK
 Location:/hosts/{hostId}/measurements
 

@@ -16,6 +16,11 @@ Format JSON, wymagana autentykacja/autoryzacja.
 
 **Przykładowa wiadomość POST:**
 ```
+Request URL:/hosts/{hostId}/measurements
+Request Method:POST
+Status Code:303 See Other
+
+Form Data:
 {
   "timeRange" : "16",
   "interval" : "2",
@@ -27,14 +32,14 @@ Format JSON, wymagana autentykacja/autoryzacja.
 Nagłówek:
 ```
 Request Method:POST
-Status Code:303 See Other
+Status Code:200 OK
 Location:/hosts/{hostId}/measurements/{measurementId}
 ```
 
 Odpowiedź:
 ```
 {
-  "id" : 132,
+  "id" : {measurementId},
   "message" : "Created successfully!"
 }
 ```

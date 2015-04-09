@@ -19,6 +19,7 @@ Format JSON, wymagana autentykacja/autoryzacja.
 Request URL:/hosts/{hostId}/measurements
 Request Method:POST
 Status Code:303 See Other
+Location:/hosts/{hostId}/measurements/{measurementId}
 
 {
   "timeRange" : "16",

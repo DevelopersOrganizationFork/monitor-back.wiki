@@ -28,16 +28,13 @@ Form Data:
 }
 ```
 
-**Przykładowy rezultat:**
-Nagłówek:
+**Przykładowa odpowiedź:**
+
 ```
 Request Method:POST
 Status Code:200 OK
 Location:/hosts/{hostId}/measurements/{measurementId}
-```
 
-Odpowiedź:
-```
 {
   "id" : {measurementId},
   "message" : "Created successfully!"

@@ -20,7 +20,6 @@ Request URL:/hosts/{hostId}/measurements
 Request Method:POST
 Status Code:303 See Other
 
-Form Data:
 {
   "timeRange" : "16",
   "interval" : "2",

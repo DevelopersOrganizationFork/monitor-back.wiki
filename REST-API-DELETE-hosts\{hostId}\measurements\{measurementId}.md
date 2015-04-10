@@ -6,14 +6,12 @@ Usuwa pomiar złożony o danym {measurementId}. Pomiar złożony może usunąć 
 
 **Informacje o zasobie:**
 
-Wymagana autentykacja/autoryzacja.
-
-**Parametry:**
-
-
+Wymagana autentykacja/autoryzacja. 
 
 
 **Przykładowy rezultat:**
 ```
-
+DELETE  
+Host: /hosts/{hostId}/measurements/{measurementId}
+HTTP/1.1 204 No Content
 ```

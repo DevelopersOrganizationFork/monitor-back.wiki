@@ -10,8 +10,9 @@ Format JSON, wymagana autentykacja/autoryzacja.
 
 **Parametry:**
 
-* timeRange (wymagany) - zwraca kolekcję hostów, których nazwa zawiera wartość nameContains
-* interval (wymagany) - zwraca kolekcję hostów, których nazwa zawiera wartość nameContains
+* measurementType (wymagany) [CPU, MEMORY, NETWORK] - typ pomiaru
+* timeRange (wymagany) - zakres czasu
+* interval (wymagany) - interwał czasowy
 * unitType (opcjonalny) [SECOND, MINUTE, HOUR] - typ jednostki, domyślnie: SECOND
 
 **Przykładowa wiadomość POST:**

@@ -2,18 +2,11 @@
 
 Powrót do: [REST API](https://github.com/DevelopersOrganizationFork/monitor-back/wiki/REST-API)
 
-Zwracana jest lista obliczonych pomiarów złożonych dla wybranego hosta.
+Zwracane są informacje o wybranym pomiarze złożonym.
 
 **Informacje o zasobie:**
 
 Format JSON, wymagana autentykacja/autoryzacja.
-
-**Parametry:**
-
-* lastCount (opcjonalny) - zwraca {lastCount} ostatnich wyników
-* fromDate (opcjonalny) - zwraca listę pomiarów, które zostały wykonane po dacie {fromDate}
-* toDate (opcjonalny) - zwraca listę pomiarów, które zostały wykonane do daty {toDate}
-
 
 **Przykładowy rezultat:**
 ```
@@ -22,19 +15,9 @@ Status Code:200 OK
 Location:/hosts/{hostId}/measurements/{measurementsId}
 
 {
-  "complexMeasurements" : [
-    {
-      "id" : "1",
-      ...
-    },
-    {
-      "id" : "2",
-      ...
-    }
-    {
-      "id" : "3",
-      ...
-    }
-  ]
+  "id" : 1,
+  "timeRange" : "16",
+  "interval" : "2",
+  "unitType" : "MINUTE"
 }
 ```

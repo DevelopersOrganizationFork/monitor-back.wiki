@@ -27,26 +27,12 @@ Location:/hosts/{hostId}/measurements
 {
   "measurements" : [
     {
-      "id" : "1",
-      "date" : "22/03/2015 10:53:22",
-      "cpu" : "14",
-      "memory" : "56",
-      "network" : 22
+      "id" : "{measurementId}",
+      "href" : "hosts/{hostId}/measurements/{measurementId}/CPU",
+      "name" : "CPU",
+      "owner" : "SYSTEM"
     },
-    {
-      "id" : "2",
-      "date" : "22/03/2015 10:48:23",
-      "cpu" : "18",
-      "memory" : "58",
-      "network" : 45
-    }
-    {
-      "id" : "3",
-      "date" : "22/03/2015 10:43:25",
-      "cpu" : "35",
-      "memory" : "76",
-      "network" : 52
-    }
+   ...
   ]
 }
 ```

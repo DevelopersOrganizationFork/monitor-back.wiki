@@ -29,7 +29,8 @@ Location:/hosts/{hostId}/measurements
     {
       "href" : "hosts/{hostId}/measurements/CPU",
       "name" : "CPU",
-      "owner" : "SYSTEM"
+      "owner" : "SYSTEM",
+      "isComplex" : "false"
     },
    ...
   ]

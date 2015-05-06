@@ -1,4 +1,4 @@
-##GET /hosts/{hostId}/measurements/{measurementsName}##
+##GET /hosts/{hostId}/measurements/{measurementId}##
 
 Powrót do: [REST API](https://github.com/DevelopersOrganizationFork/monitor-back/wiki/REST-API)
 
@@ -12,14 +12,17 @@ Format JSON, wymagana autentykacja/autoryzacja.
 ```
 Request Method:POST
 Status Code:200 OK
-Location:/hosts/{hostId}/measurements/{measurementsName}
+Location:/hosts/{hostId}/measurements/{measurementId}
 
 [
   {
-    "date" : "12/02/2015 11:22:44",
-    
+    "date" : "12/02/2015 11:22:44", /*moze byc timestamp*/
+    "value" : 32
   },
-{
+  {
+    "date" : "12/02/2015 11:22:51", /*moze byc timestamp*/
+    "value" : 45
+  }
+...
+]
 
-}]
-```

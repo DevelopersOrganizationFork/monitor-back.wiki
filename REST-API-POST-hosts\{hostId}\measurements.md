@@ -38,6 +38,7 @@ Location:/hosts/{hostId}/measurements/{measurementId}
 
 {
   "id" : {measurementId},
+  "href" : hosts/{hostid}/measurements/{measurementId}
   "message" : "Created successfully!"
 }
 ```

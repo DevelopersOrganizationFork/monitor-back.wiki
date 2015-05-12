@@ -26,6 +26,7 @@ Location:/hosts/{hostId}/measurements/{measurementId}
   "timeRange" : "16",
   "interval" : "2",
   "unitType" : "MINUTE"
+  "measurementType" : "CPU"
 }
 ```
 
@@ -37,7 +38,7 @@ Status Code:200 OK
 Location:/hosts/{hostId}/measurements/{measurementId}
 
 {
-  "id" : {measurementId},
+  "id" : {measurementId}, //nazwa pomiaru
   "href" : hosts/{hostid}/measurements/{measurementId}
   "message" : "Created successfully!"
 }

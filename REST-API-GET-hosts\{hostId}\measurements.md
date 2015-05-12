@@ -13,7 +13,6 @@ Format JSON, wymagana autentykacja/autoryzacja.
 **Parametry:**
 
 * lastCount (opcjonalny) - zwraca {lastCount} ostatnich wyników
-* measurementType (opcjonalny) [ALL, CPU, MEMORY, NETWORK] - zwraca pomiary wybranego typu {measurementType}, domyślny typ: ALL.
 * fromDate (opcjonalny) - zwraca listę pomiarów, które zostały wykonane po dacie {fromDate}
 * toDate (opcjonalny) - zwraca listę pomiarów, które zostały wykonane do daty {toDate}
 

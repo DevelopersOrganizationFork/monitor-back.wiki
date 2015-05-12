@@ -14,16 +14,18 @@ Format JSON, wymagana autentykacja/autoryzacja.
 Request Method:POST
 Status Code:200 OK
 Location:/hosts/{hostId}/measurements/{measurementId}
-
-[
-  {
-    "date" : "12/02/2015 11:22:44", /*moze byc timestamp*/
-    "value" : 32
-  },
-  {
-    "date" : "12/02/2015 11:22:51", /*moze byc timestamp*/
-    "value" : 45
-  }
-...
-]
+{
+  "name" : "CPU",
+  [
+    {
+      "date" : "12/02/2015 11:22:44", /*moze byc timestamp*/
+      "value" : 32
+    },
+    {
+      "date" : "12/02/2015 11:22:51", /*moze byc timestamp*/
+      "value" : 45
+    },
+  ...
+  ]
+}
 

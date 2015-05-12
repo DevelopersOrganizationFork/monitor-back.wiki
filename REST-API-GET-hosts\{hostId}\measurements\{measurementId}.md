@@ -3,6 +3,7 @@
 Powrót do: [REST API](https://github.com/DevelopersOrganizationFork/monitor-back/wiki/REST-API)
 
 Zwracane są informacje o wybranym pomiarze złożonym.
+{measurementId} - unikatowa nazwa pomiaru 
 
 **Informacje o zasobie:**
 

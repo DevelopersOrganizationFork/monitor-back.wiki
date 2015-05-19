@@ -11,6 +11,7 @@ Format JSON, wymagana autentykacja/autoryzacja.
 **Parametry:**
 
 * measurementType (wymagany) [CPU, MEMORY, NETWORK] - typ pomiaru
+* userId (wymaganny)
 * timeRange (wymagany) - zakres czasu
 * interval (wymagany) - interwał czasowy
 * unitType (opcjonalny) [SECOND, MINUTE, HOUR] - typ jednostki, domyślnie: SECOND

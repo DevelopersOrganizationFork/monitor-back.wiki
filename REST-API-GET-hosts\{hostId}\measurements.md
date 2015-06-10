@@ -2,8 +2,7 @@
 
 Powrót do: [REST API](https://github.com/DevelopersOrganizationFork/monitor-back/wiki/REST-API)
 
-Zwracana jest lista pomiarów dla wybranego hosta.
-Domyślnie zwracana jest lista 10 ostatnich pomiarów prostych.
+Zwracana jest lista dostępnych pomiarów dla wybranego hosta.
 
 
 **Informacje o zasobie:**
@@ -11,12 +10,6 @@ Domyślnie zwracana jest lista 10 ostatnich pomiarów prostych.
 Format JSON, wymagana autentykacja/autoryzacja.
 
 **Parametry:**
-
-* lastCount (opcjonalny) - zwraca {lastCount} ostatnich wyników
-* fromDate (opcjonalny) - zwraca listę pomiarów, które zostały wykonane po dacie {fromDate}
-* toDate (opcjonalny) - zwraca listę pomiarów, które zostały wykonane do daty {toDate}
-
-
 **Przykładowy rezultat:**
 ```
 Request Method:GET
@@ -26,10 +19,12 @@ Location:/hosts/{hostId}/measurements
 {
   "measurements" : [
     {
-      "href" : "hosts/{hostId}/measurements/{measurementId}",
       "name" : "CPU",
-      "owner" : "SYSTEM",
-      "isComplex" : "false"
+      "type" : "CPU"
+    },
+    {
+      "name" : "CPU5min_complex",
+      "type" : "CPU"
     },
    ...
   ]
